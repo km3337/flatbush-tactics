@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/gear/meezis_breeze.gd" id="1_mzbrz"]
+
+[resource]
+script = ExtResource("1_mzbrz")
+id = &"meezis_breeze"
+display_name = "Meezi's Breeze"
+description = "Catch your breath: heal 1 HP at the start of every battle."
+rarity = 2
+sources = 6
+abbreviation = "MB"
+color = Color(0.3, 0.55, 0.6, 1)
